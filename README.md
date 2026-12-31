@@ -63,7 +63,7 @@ The following are screenshots of the existing **development drafts**, not a live
 
 ![Owner-approved festival offer workflow](screenshots/03-owner-offers.png)
 
-[View all seven annotated screenshots](screenshots/README.md), including the registration, birthday, delivery tracking, error alert and separate no-send test.
+[View all six annotated screenshots](screenshots/README.md), including registration, birthday, delivery tracking and error alerts.
 
 ## Technology
 
