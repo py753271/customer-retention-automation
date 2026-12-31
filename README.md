@@ -55,6 +55,16 @@ The workflows are independent because registration submissions, owner commands, 
 | Delivery Tracking | WhatsApp status event | Match and record provider status |
 | Error Alerts | Error trigger | Send sanitized failure alerts |
 
+## Workflow screenshots
+
+The following are screenshots of the existing **development drafts**, not a live V6 deployment. The final V6 private package includes additional safety branches and the sixth workflow (Dispatch Queue Worker).
+
+![Production draft workflow overview](screenshots/01-workflow-overview.png)
+
+![Owner-approved festival offer workflow](screenshots/03-owner-offers.png)
+
+[View all seven annotated screenshots](screenshots/README.md), including the registration, birthday, delivery tracking, error alert and separate no-send test.
+
 ## Technology
 
 **n8n** · **JavaScript** · **Google Apps Script** · **Google Sheets** · **Slack** · **REST APIs / Webhooks** · **WhatsApp Business API**
