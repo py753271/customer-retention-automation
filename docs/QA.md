@@ -24,3 +24,13 @@ All eight load scenarios matched expected outcomes. The QR test simulated 100 co
 ## Limitations and production gates
 
 Mock provider statuses are not real message receipts. Synthetic concurrency is not a live load test of Apps Script or hosted n8n. Physical QR, client-specific authorization, credentials, hosting and execution quotas, real template and webhook configuration, and controlled live delivery verification remain before go-live.
+
+## Additional V6 source recheck (31 December 2026)
+
+- Six workflow exports parsed, inactive, with 61 nodes and 28 Code nodes; no dangling node connections, credential bindings or pinned execution data.
+- 313/313 isolated JavaScript logic tests passed across registration, owner authorization, sending gates, birthday eligibility, queue handling, duplicate claims, receipt transitions, opt-out and redacted alerts.
+- 55/55 mocked backend checks passed, with zero provider calls; covered cross-source duplicate prevention, validation, consent, locked snapshots and sending controls.
+- All 28 JavaScript Code nodes and both Apps Script files passed syntax checking. The Python import helper also passed syntax checking.
+- An actual n8n manual test in the separate WhatsApp Test workflow completed with its Send Template node deactivated and its no-send assertion passing.
+
+The 368 tests were **isolated behavior cases, not 368 n8n cloud executions**. No real WhatsApp messages were sent. Private V6 package files remain byte-identical to the archived package.
