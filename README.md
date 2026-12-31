@@ -6,6 +6,12 @@
 
 Designed for restaurants, furniture stores, salons and other businesses that want to retain existing customers with timely offers, without manually managing customer lists and sending individual messages.
 
+## Problem statement
+
+Local businesses often collect customer details informally, lose track of birthdays, manage festival offers manually, and cannot easily tell whether a message was sent, delivered or failed. This creates repetitive work for owners, duplicate registrations and missed opportunities for repeat visits.
+
+**Solution:** a reusable six-workflow system using one business-specific customer database, owner-controlled offers, consent-aware eligibility checks, queued dispatch and reliable status tracking. It is designed to reduce repetitive follow-up while keeping campaign control with the business owner.
+
 ## What it does
 
 - QR-based registration and optional import of a business's existing customer list.
@@ -65,7 +71,7 @@ No AI service is required to run the workflows.
 | Duplicate prevention | Replay attempts blocked |
 | Recovery | Accepted, failed and uncertain outcomes distinguished |
 
-All eight reported load scenarios matched expected simulated outcomes. Actual Google Sheets / Apps Script integration and isolated n8n staging were also tested. **No real customer messages were sent.** These results do not establish real provider throughput or delivery success.
+All eight reported load scenarios matched expected simulated outcomes. A separate recheck of the archived V6 source passed **368/368 isolated behavior cases**, with six JSON structure checks, 30 JavaScript syntax checks and Python import-helper syntax verified. Actual Google Sheets / Apps Script integration and isolated n8n staging were also tested. **No real customer messages were sent.** These results do not establish real provider throughput or delivery success.
 
 Read the [QA summary](docs/QA.md) and [demo walkthrough](docs/DEMO.md).
 
