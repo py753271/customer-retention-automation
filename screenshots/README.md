@@ -31,8 +31,3 @@ Asynchronous WhatsApp status events are matched to existing campaign jobs. The W
 Centralized error trigger, redacted details and a private Slack alert.
 
 ![Error Alerts workflow](06-error-alerts.png)
-
-## 07. Separate no-send smoke test
-Testing-only workflow, excluded from the V6 production package. Send Template is deactivated; the checked dispatch gate and assertion passed. **Zero real WhatsApp messages were sent.**
-
-![No-send test](07-no-send-test.png)
